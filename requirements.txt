@@ -1,0 +1,3 @@
+python-telegram-bot==22.7
+yfinance==1.4.1
+pytz==2026.2
